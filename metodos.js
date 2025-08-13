@@ -32,7 +32,7 @@ console.log(`los primeros 5 caracteres de la frase son: ${subcadena}`);
 
 // 6.slice
 const subcadenaslice = frase.slice(0,5);
-console.log(`los primeros 5 caracteres de la frase son: ${subcadenaslice}`);
+console.log(`los rimeros 5 caracteres de la frase son: ${subcadenaslice}`);
 
 const subcadenaslice2 = frase.slice(-5);
 console.log(`los primeros 5 caracteres de la frase son: ${subcadenaslice2}`);
